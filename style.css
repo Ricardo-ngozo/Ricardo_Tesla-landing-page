@@ -1,0 +1,529 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+
+
+
+body {
+color: #111;
+background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 16px 40px;
+position: sticky;
+top: 0;
+background: white;
+z-index: 1000;
+}
+
+.tesla-logo {
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.nav-links {
+display: flex;
+gap: 20px;
+}
+
+.nav-links a {
+text-decoration: none;
+color: #111;
+font-size: 14px;
+font-weight: 500;
+}
+
+.nav-icons {
+display: flex;
+gap: 15px;
+font-size: 18px;
+}
+
+/* HERO */
+#hero {
+background-image: url("./assets/Homepage-Promo-Meet-Model-Y-Desktop.avif");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 90vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 16px;
+text-align: center;
+}
+
+#hero h1 {
+font-size: 48px;
+font-weight: 600;
+}
+
+#hero p {
+font-size: 18px;
+color: #555;
+}
+
+.hero-buttons {
+display: flex;
+gap: 12px;
+margin-top: 10px;
+}
+
+/* BUTTONS */
+button {
+padding: 10px 24px;
+border-radius: 5px;
+border: none;
+font-size: 14px;
+cursor: pointer;
+}
+
+button:first-child {
+background: #111;
+color: white;
+}
+
+button:last-child {
+background: #E4E4E4;
+}
+
+/* CARDS SECTION 1 */
+
+.card-model-s {
+background-image: url("images/../assets/model-s.jpg");
+}
+
+#cards1 {
+  padding: 40px 0;
+  overflow: hidden;
+}
+
+/* THE MOVING ROW */
+.cards-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 0 40px;
+}
+
+.cards-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD STYLE */
+.card {
+  flex: 0 0 80%; /* :point_left: makes next card peek */
+  height: 420px;
+
+  background: #111;
+  color: white;
+  border-radius: 16px;
+
+  padding: 30px;
+
+  scroll-snap-align: start;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+
+  position: relative;
+  overflow: hidden;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+/* DESKTOP: show 3 like your image */
+@media (min-width: 900px) {
+  .card {
+    flex: 0 0 32%;
+}
+
+}
+
+/* BUTTONS */
+.card-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.card-buttons button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* CARDS BACKGROUNDS */
+.Card1 {
+  background-image: url("assets/Homepage-Card-Model-3-Desktop-US_PR_MX.avif");
+}
+
+.Card2 {
+  background-image: url("./assets/Homepage-Promo-Meet-Model-Y-Desktop.avif");
+}
+
+.Card3 {
+  background-image: url("Assets/Homepage-Card-Cybertruck-Desktop-US_PR_MX.avif");
+}
+
+.Card4 {
+  background-image: url("Assets/Homepage-Card-Model-S-Desktop-US-v3.avif");
+}
+
+.Card5 {
+  background-image: url("assets/Homepage-Card-Model-X-Desktop-US_PR_MX.avif");
+}
+
+
+/* SECTION 2 */
+/* Section layout */
+#cards2 {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  background-color: #F5F5F5;
+}
+
+/* Each card */
+.card2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #EAEAEA;
+  border-radius: 12px;
+  padding: 30px;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Text styling */
+.card2 h4 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.card2 p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+  max-width: 60%;
+}
+
+/* Button */
+.card2 button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Add images using background */
+.card2:nth-child(1) {
+  background-image: url(assets/Homepage-Grid-Current-Offers.avif);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 40%;
+}
+
+.card2:nth-child(2) {
+  background-image: url(assets/Homepage-Grid-American-Heroes-v2.avif);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 40%;
+}
+
+/* ---------- SECTION 3 (HERO CARDS) ---------- */
+#cards3 {
+  display: flex;
+  gap: 20px;
+  padding: 0 40px 40px;
+}
+
+.card3 {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* left big card */
+.card3:first-child {
+  flex: 2;
+  height: 400px;
+  background-image: url(./Assets/Homepage-FSD-Safety-Report-Split-Desktop.avif);
+}
+
+/* right small card */
+.card3:last-child {
+  flex: 1;
+  height: 400px;
+  background-image: url(./Assets/Homepage-Features-Desktop.avif);
+}
+
+/* overlay effect */
+.card3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+}
+
+.card3 * {
+  position: relative;
+  z-index: 1;
+}
+
+/* text */
+.card3 h4 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.card3 p {
+  margin-bottom: 20px;
+}
+
+/* buttons */
+.card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.card3 button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.card3 button:first-child {
+  background: #3E6AE1;
+  color: white;
+}
+
+.card3 button:last-child {
+  background: white;
+  color: black;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  #cards2,
+  #cards3 {
+    flex-direction: column;
+  }
+
+  .card2 {
+    background-size: 60%;
+  }
+}
+
+#map img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ---------- CARDS4 (Find Your Charge) ---------- */
+#cards4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  gap: 20px;
+  background: #F5F5F5;
+  flex-wrap: wrap;
+}
+
+/* left text block */
+.charge-info {
+  flex: 2;
+}
+
+.charge-info h4 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.charge-info p {
+  color: #555;
+  max-width: 500px;
+}
+
+/* right stats */
+.charge-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.charge-stat h4 {
+  font-size: 28px;
+}
+
+.charge-stat p {
+  color: #777;
+}
+
+/* buttons reuse */
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card-buttons button {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.card-buttons button:first-child {
+  background: black;
+  color: white;
+}
+
+.card-buttons button:last-child {
+  background: #ddd;
+}
+
+/* ---------- PANELS SECTION ---------- */
+#panels {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+}
+
+/* hide scrollbar */
+#panels::-webkit-scrollbar {
+  display: none;
+}
+
+/* each panel */
+.panel {
+  flex: 0 0 80%;
+  height: 280px;
+
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 20px;
+  color: white;
+
+  background-size: cover;
+  background-position: center;
+
+  scroll-snap-align: start;
+}
+
+/* desktop view */
+@media (min-width: 900px) {
+  .panel {
+    flex: 0 0 32%;
+  }
+}
+
+/* overlay effect */
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+}
+
+.panel * {
+  position: relative;
+  z-index: 1;
+}
+
+/* text */
+.panel h4 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.panel p {
+  font-size: 14px;
+}
+
+/* ---------- PANEL BACKGROUNDS ---------- */
+.panel1 {
+  background-image: url("./Assets/Homepage-Card-Solar-Panels-Desktop-v2.avif");
+}
+
+.panel2 {
+  background-image: url("./Assets/Homepage-Card-Powerwall-Desktop.avif");
+}
+
+.panel3 {
+  background-image: url("./Assets/Homepage-Card-Megapack-Desktop-v2.avif");
+}
+
+.panel4 {
+  background-image: url("./Assets/Homepage-Card-Solar-Roof-Desktop-v2.avif");
+}
+
+/* ---------- DISCLAIMER ---------- */
+.disclaimer {
+  font-size: 12px;
+  color: #E90E0E;
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* FOOTER */
+.footer {
+padding: 20px;
+text-align: center;
+background: grey;
+}
+
+.footer-links {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+}
+
+.footer-links a {
+text-decoration: none;
+font-size: 12px;
+color: #555;
+}
